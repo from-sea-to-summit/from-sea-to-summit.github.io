@@ -3,7 +3,7 @@ layout: post
 title: "Expert workshop in Vis island"
 date: 2026-12-07 12:00:00 -0000
 categories: news meetings
-author: "Klar Kvesić"
+author: "Klara Kvesić"
 ---
 
 
